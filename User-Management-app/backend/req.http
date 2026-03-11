@@ -1,0 +1,34 @@
+POST http://localhost:5000/user-api/users
+Content-Type: application/json
+
+{
+   "name": "ravi",
+   "email":"ravi@gmail.com",
+   "dateOfBirth":"1-1-2005",
+   "mobileNumber":"1234567809"
+}
+
+###
+GET http://localhost:5000/user-api/users
+
+###
+GET http://localhost:5000/user-api/users/69a6980c4350e9810b4e83a1
+
+###
+DELETE http://localhost:5000/user-api/users/69a6980c4350e9810b4e83a1
+
+###
+PUT http://localhost:5000/user-api/users/69a6980c4350e9810b4e83a1
+Content-Type: application/json
+
+{
+    "name": "ravi",
+   "email":"ravi23@gmail.com",
+   "dateOfBirth":"1-1-2005",
+   "mobileNumber":"1234567809"
+}
+
+###Activate user
+PATCH http://localhost:5000/user-api/users/69a6980c4350e9810b4e83a1
+
+
